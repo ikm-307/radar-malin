@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ikm-307.github.io/radar-malin/sitemap.xml
